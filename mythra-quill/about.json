@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "mythra-quill",
+  "tagline": "A familiar word processor with Claude built in to help you write.",
+  "intro": "Mythra Quill is a desktop word processor that works the way Word does: a ribbon, real page layout, styles, tables and your own .docx files. Open the Claude panel and ask, in plain words, for a new section, a proofread or a tidier layout, and watch the changes appear in your document. Anything Claude does can be undone like any other edit.",
+  "highlights": [
+    {
+      "icon": "FileText",
+      "title": "Feels like Word",
+      "body": "Headings and styles, lists, tables, charts, headers and footers, footnotes and a table of contents, laid out on real pages."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Claude built in",
+      "body": "Ask Claude to draft, edit, proofread or format your document. It reads what you've written and makes the changes for you."
+    },
+    {
+      "icon": "Undo2",
+      "title": "Every change is undoable",
+      "body": "Each change Claude makes is one step in your undo history, and before it replaces or removes a lot of text, it asks you first."
+    },
+    {
+      "icon": "MessagesSquare",
+      "title": "Comments and track changes",
+      "body": "Leave comments, reply to them and track edits, then accept or reject each change, just like reviewing in Word."
+    },
+    {
+      "icon": "Files",
+      "title": "Works with your files",
+      "body": "Opens and saves Word documents (.docx), Markdown, HTML and plain text, and prints or exports to PDF."
+    },
+    {
+      "icon": "PenLine",
+      "title": "Spell check and AutoRecover",
+      "body": "Misspelled words are underlined as you type, and Quill keeps a recovery copy of unsaved work in case something goes wrong."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-newsletter.webp",
+      "alt": "A community garden newsletter open in Mythra Quill, with a title, subtitle, headings and formatted paragraphs on a page below the Home ribbon.",
+      "caption": "A newsletter laid out with styles on a real page.",
+      "theme": "light"
+    },
+    {
+      "file": "02-claude-assistant.webp",
+      "alt": "The Claude panel beside the newsletter. Claude has added a How to get involved section with three bullet points after being asked in plain words, and lists the steps it took.",
+      "caption": "Ask Claude for a new section, and it writes it into your document in your own styles.",
+      "theme": "light"
+    },
+    {
+      "file": "03-tables.webp",
+      "alt": "A table of winter workday dates, tasks and meeting places, with the Table Design ribbon open showing table style options.",
+      "caption": "Tables with built-in styles, header rows and banding.",
+      "theme": "light"
+    },
+    {
+      "file": "04-review.webp",
+      "alt": "The Review ribbon with Track Changes on. Edits in the first paragraph are marked as insertions and deletions, a chart shows produce donated by month, and a comment from a co-editor sits in the margin.",
+      "caption": "Track changes and threaded comments for reviewing with others.",
+      "theme": "light"
+    },
+    {
+      "file": "05-dark-mode.webp",
+      "alt": "Mythra Quill in dark mode with the Claude panel open, showing suggestions such as Proofread and tighten this document.",
+      "caption": "Dark mode, with the Claude panel ready for your first request.",
+      "theme": "dark"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How Claude helps",
+      "body": "Click Claude in the top corner to open the assistant beside your document. Describe what you want and Claude reads your document, then makes the changes using Quill's own editing tools. You can see each step it took and jump to the text it changed.",
+      "bullets": [
+        "Draft new sections, letters and reports.",
+        "Proofread, tighten or change the tone of what you've written.",
+        "Format a rough draft into a polished document with proper headings, lists and tables.",
+        "Turn on Track Changes and Claude's edits are marked as tracked changes under its own name, for you to accept or reject.",
+        "By default Claude can only work inside your document. Web search and access to other files are off unless you turn them on in its settings."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Everyday writing at home, at school or in a small business.",
+      "bullets": [
+        "Letters, reports, memos, resumes and newsletters (there are templates to start from).",
+        "Opening Word documents people send you, and sending them back.",
+        "Reviewing a document with someone else using comments and tracked changes.",
+        "Getting a first draft down quickly, with Claude there to help."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "Your documents are ordinary files saved wherever you choose. When you ask Claude something, the parts of the document it needs are sent to Claude to get an answer. Quill never stores or passes on your Claude sign-in, and an API key you add is encrypted by your computer's secure storage."
+    }
+  ],
+  "requirements": [
+    "Windows 10 or 11, or a Mac with Apple silicon.",
+    "The Claude assistant needs your own Claude account (signed in through Claude Code) or your own Anthropic API key. The word processor itself works without one.",
+    "On most PCs you don't have to install Claude Code first: Quill uses yours if it's installed, or the copy that comes with it. You sign in once from the Claude panel.",
+    "On Windows on Arm, install Claude Code yourself first. The copy that comes with Quill only runs on standard (x64) PCs.",
+    "Claude needs an internet connection."
+  ],
+  "links": [
+    {
+      "label": "Source code on GitHub",
+      "url": "https://github.com/m17h/Mythra-Quill"
+    }
+  ],
+  "license": "Open source (MIT)"
+}

@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "mythra-chat",
+  "tagline": "Chat with AI bots that know your documents and keep their own notes.",
+  "intro": "Mythra Chat lets you make your own AI bots and chat with them. Each bot has a folder of simple Markdown documents that hold its personality and everything it knows. You choose which documents a conversation uses, and the bot can update its own notes as you talk, so it remembers what matters.",
+  "highlights": [
+    {
+      "icon": "Bot",
+      "title": "Bots of your own",
+      "body": "Give each bot a name, a color and an emoji, and a few lines about who it is. Start from a template or a blank page, and make as many as you like."
+    },
+    {
+      "icon": "FileText",
+      "title": "Knowledge in plain documents",
+      "body": "A bot's personality, memory and know-how live in ordinary Markdown files in its own folder. Edit them in the built-in editor, or in any text editor you like."
+    },
+    {
+      "icon": "Layers",
+      "title": "Choose the context for each chat",
+      "body": "Switch documents on or off for each conversation and see how much room they take. Set which ones every new chat starts with."
+    },
+    {
+      "icon": "Undo2",
+      "title": "Bots that keep notes",
+      "body": "Ask a bot to remember something and it writes it down in its documents. Each change appears in the chat with a before-and-after view and an Undo button."
+    },
+    {
+      "icon": "Lock",
+      "title": "You decide what can change",
+      "body": "Lock a document and the bot can still read it but never change it. Bots only reach the documents in their own folder, unless you let one read the others' too."
+    },
+    {
+      "icon": "Plug",
+      "title": "Use the AI you already have",
+      "body": "Connect an OpenRouter key, your ChatGPT subscription through Codex, or your Claude subscription through Claude Code, and pick the model for each chat."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-chat.webp",
+      "alt": "A chat with Ada, a writing coach bot: her suggestions for a tighter paragraph, then a card saying she edited memory.md, with Open and Undo. On the right, the context panel lists her documents with on/off switches, one of them locked.",
+      "caption": "Chat with your bots, with their documents right beside the conversation.",
+      "theme": "light"
+    },
+    {
+      "file": "02-doc-edit.webp",
+      "alt": "Halcyon, a game master bot, has updated its memory: the edit card is open and shows the removed line in red and the added lines in green, with Open and Undo buttons. A second card says it created a new character page.",
+      "caption": "When a bot updates its notes, you see exactly what changed, and can undo it.",
+      "theme": "light"
+    },
+    {
+      "file": "03-context.webp",
+      "alt": "A locked document open in the side panel's editor, marked “Locked for Halcyon: it can read it, you can still edit”. In the chat, Halcyon explains it left a locked rules document as it was.",
+      "caption": "Edit any document right in the app. Locked ones the bot can read but never change.",
+      "theme": "light"
+    },
+    {
+      "file": "04-new-bot.webp",
+      "alt": "The Create a bot window: the name Wren, a one-line description, a teal color and a compass emoji, with a live preview of the bot's icon.",
+      "caption": "Make a bot in a minute: a name, a look, then a model and a few lines about who it is.",
+      "theme": "light"
+    },
+    {
+      "file": "05-dark.webp",
+      "alt": "The dark theme, with Chef Remy's recipe chat and the model picker open in the message box: OpenRouter, Codex and Claude Code on the left, Claude models on the right.",
+      "caption": "Pick the provider and model for each chat right in the message box, here in the dark theme.",
+      "theme": "dark"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "The first time you open Mythra Chat, it walks you through getting set up.",
+      "bullets": [
+        "Choose where your library goes. Mythra Chat makes a Mythra Chat folder there, with one folder for each bot.",
+        "Connect at least one AI provider: OpenRouter, Codex or Claude Code.",
+        "Create your first bot: give it a name and a look, pick a model, and describe who it is.",
+        "Start chatting. Open the context panel to switch documents on or off, or to edit them."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Anyone who wants an AI that knows their material and keeps it up to date:",
+      "bullets": [
+        "A writing partner that knows your characters, places and style.",
+        "A study buddy that has your course notes.",
+        "A work assistant with your product notes, checklists and templates.",
+        "Characters for a story or a game, each with a memory of their own."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "Your bots, their documents and your chats are normal files in the library folder you chose, so you can back them up, sync them or open them in other apps. Each message goes only to the AI provider you picked for that chat. Your OpenRouter key is kept in your computer's secure storage (Keychain on a Mac, Credential Manager on Windows). Mythra Chat itself only goes online to reach your AI provider and to check for its own updates."
+    }
+  ],
+  "requirements": [
+    "macOS (Apple silicon and Intel) and Windows (64-bit).",
+    "Needs at least one AI provider: an OpenRouter account and API key (pay as you go), a ChatGPT subscription with Codex installed, or a Claude subscription with Claude Code installed.",
+    "Codex and Claude Code use their own sign-in. If you aren't signed in, Mythra Chat helps you do it.",
+    "Uses the internet for chats and updates."
+  ],
+  "links": []
+}

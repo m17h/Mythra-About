@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "id": "mythra-ledger",
+  "tagline": "A familiar spreadsheet app with Claude built in to help you.",
+  "intro": "Mythra Ledger is a desktop spreadsheet app that works the way Excel does: a ribbon, a formula bar, sheets, charts and your own .xlsx files. Open the Claude panel and ask, in plain words, for a summary sheet, a chart or a tidy-up, and watch the changes appear in your workbook. Anything Claude does can be undone like any other edit.",
+  "highlights": [
+    {
+      "icon": "Table2",
+      "title": "Feels like Excel",
+      "body": "Formulas, number formats, sort and filter, conditional formatting and multiple sheets, in a layout you already know."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Claude built in",
+      "body": "Ask Claude to build, fill, clean up, explain or analyze your sheets. It reads your workbook and makes the changes for you."
+    },
+    {
+      "icon": "Undo2",
+      "title": "Every change is undoable",
+      "body": "Claude's edits show up live and go into the same undo history as yours, so one click takes any of them back."
+    },
+    {
+      "icon": "ChartColumn",
+      "title": "Charts and PivotTables",
+      "body": "Turn a selection into a chart with recommended layouts, add sparklines, or summarize data with a PivotTable."
+    },
+    {
+      "icon": "FileSpreadsheet",
+      "title": "Works with your files",
+      "body": "Opens and saves Excel workbooks (.xlsx), CSV and TSV files, so you can share them with people who use other apps."
+    },
+    {
+      "icon": "LifeBuoy",
+      "title": "AutoRecover",
+      "body": "While you have unsaved changes, Ledger keeps a recovery copy, so a crash doesn't cost you your work."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-sales-overview.webp",
+      "alt": "A bakery's monthly sales sheet in Mythra Ledger with totals, data bars on the profit column and a stacked column chart of sales by product line.",
+      "caption": "A sales tracker with formulas, conditional formatting and a chart.",
+      "theme": "light"
+    },
+    {
+      "file": "02-claude-assistant.webp",
+      "alt": "The Claude panel beside a Quarterly sheet. Claude has built the quarterly totals table and a sales-and-profit column chart after being asked in plain words.",
+      "caption": "Ask Claude for a quarterly summary and a chart, and it builds both in your workbook.",
+      "theme": "light"
+    },
+    {
+      "file": "03-formula-help.webp",
+      "alt": "A formula being typed in a cell. The ranges it refers to are highlighted in color on the sheet, and a tooltip explains the MATCH function's arguments.",
+      "caption": "Formula help as you type, with the referenced cells highlighted.",
+      "theme": "light"
+    },
+    {
+      "file": "04-insert-chart.webp",
+      "alt": "The Insert Chart dialog showing recommended chart styles and a large preview of targets versus actual sales for four product lines.",
+      "caption": "Recommended charts preview your data before you insert them.",
+      "theme": "light"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How Claude helps",
+      "body": "Click Claude in the top corner to open the assistant beside your sheet. Describe what you want and Claude looks at your workbook, then makes the changes using Ledger's own spreadsheet tools. You can see each step it took and jump to the cells it changed.",
+      "bullets": [
+        "Build new sheets, tables and charts from your data.",
+        "Explain a formula, or fix one that shows an error.",
+        "Clean up pasted or imported data.",
+        "By default Claude can only work inside your spreadsheet. Web search and access to other files are off unless you turn them on in its settings."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Everyday number work at home or in a small business.",
+      "bullets": [
+        "Budgets, sales trackers and simple reports.",
+        "Opening Excel files people send you, and sending them back.",
+        "Making sense of a CSV export from a bank or an online shop.",
+        "Learning spreadsheets, with Claude there to explain."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "Your workbooks are ordinary files saved wherever you choose. When you ask Claude something, the parts of the workbook it needs are sent to Claude to get an answer. Ledger never stores or passes on your Claude sign-in, and an API key you add is encrypted by your computer's secure storage."
+    }
+  ],
+  "requirements": [
+    "Windows 10 or 11, or a Mac with Apple silicon.",
+    "The Claude assistant needs your own Claude account (signed in through Claude Code) or your own Anthropic API key. The spreadsheet itself works without one.",
+    "On most PCs you don't have to install Claude Code first: Ledger uses yours if it's installed, or the copy that comes with it. On Windows on Arm, install Claude Code yourself first. You sign in once from the Claude panel.",
+    "Claude needs an internet connection."
+  ],
+  "links": [
+    {
+      "label": "Source code on GitHub",
+      "url": "https://github.com/m17h/Mythra-Ledger"
+    }
+  ],
+  "license": "Open source (MIT)"
+}

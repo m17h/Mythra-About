@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "id": "mythra-harness",
+  "tagline": "A hands-on AI assistant that runs on your own computer, with LM Studio.",
+  "intro": "Mythra Harness turns the AI models you've downloaded in LM Studio into an assistant that can actually do the work: run commands, write and fix files, use Python, search the web and browse pages. You describe a task in a chat and watch every step it takes. The model runs on your own PC, and you decide how much it may do without asking.",
+  "highlights": [
+    {
+      "icon": "Cpu",
+      "title": "Your models, your computer",
+      "body": "It uses the models you already have in LM Studio. Load or eject one with a click, and adjust its settings right there."
+    },
+    {
+      "icon": "Terminal",
+      "title": "It does the work",
+      "body": "The assistant runs commands, reads and edits files, writes Python, searches the web and opens real pages in a browser to get a task done."
+    },
+    {
+      "icon": "ListChecks",
+      "title": "See every step",
+      "body": "Its thinking, each action and its result, and a before-and-after view of every file it changes all appear in the chat as it works."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "You stay in control",
+      "body": "In Ask mode it asks before changing a file or running a command. Auto-edit and Full auto let it work on its own when you're comfortable."
+    },
+    {
+      "icon": "FolderKanban",
+      "title": "Projects keep you organized",
+      "body": "Add a folder as a project, and every chat in it works in that folder. Search finds any past chat."
+    },
+    {
+      "icon": "Gauge",
+      "title": "Keep an eye on your PC",
+      "body": "Live memory, graphics card and processor use sit in the corner, so you can see how hard the model is working."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-new-chat.webp",
+      "alt": "Mythra Harness's new chat screen with the violet Mythra logo, the loaded model and project, and four suggested tasks.",
+      "caption": "Start a chat in a project folder, or pick one of the suggested tasks.",
+      "theme": "light"
+    },
+    {
+      "file": "02-agent-at-work.webp",
+      "alt": "A chat where the assistant runs the tests, reads a file, searches the code, edits a file and runs the tests again, each step listed with its time.",
+      "caption": "Every thought and action is listed as it happens.",
+      "theme": "light"
+    },
+    {
+      "file": "03-approval.webp",
+      "alt": "The assistant asks “Edit src/http.ts?” and shows the exact change, with Allow and Deny buttons underneath.",
+      "caption": "In Ask mode, nothing changes until you press Allow.",
+      "theme": "light"
+    },
+    {
+      "file": "04-models.webp",
+      "alt": "The Models panel listing one loaded model and several downloaded ones, each with Load and Settings buttons and how much memory it needs.",
+      "caption": "Load, eject and tune your LM Studio models in one place.",
+      "theme": "light"
+    },
+    {
+      "file": "05-dark-diff.webp",
+      "alt": "The dark theme, showing a file change with the removed line in red and the added line in green.",
+      "caption": "Before-and-after views of every edit, here in the dark theme.",
+      "theme": "dark"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "Mythra Harness works alongside LM Studio, the free app for downloading and running AI models on your own computer.",
+      "bullets": [
+        "Open the Models panel and load one of your downloaded models. If LM Studio isn't running yet, Mythra Harness starts it for you.",
+        "Pick the folder to work in, or start a chat inside a project.",
+        "Choose how free the assistant is: Ask, Auto-edit or Full auto.",
+        "Describe the task and watch it work. Press Esc to stop it at any time."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Anything you'd hand to a helper who can use your computer:",
+      "bullets": [
+        "Finding and fixing problems in a coding project.",
+        "Writing small scripts, for example one that renames photos by date.",
+        "Looking something up on the web and getting a short answer with sources.",
+        "Tidying up a folder: sorting, renaming or summarizing the files in it."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "The AI model runs on your own computer, and your chats and settings are saved there too. Mythra Harness itself only goes online when a task needs it, such as a web search or opening a web page, and to check for its own updates. Files the assistant deletes go to the Recycle Bin, so you can get them back."
+    }
+  ],
+  "requirements": [
+    "Windows (64-bit), or a Mac with Apple silicon.",
+    "Needs LM Studio (free) with at least one model downloaded.",
+    "Models run on your own computer, so a fast PC with plenty of memory, ideally with a graphics card, works best.",
+    "To let it run Python, install Python from python.org. Everything else is included.",
+    "Uses the internet only for web searches, web pages and updates."
+  ],
+  "links": []
+}

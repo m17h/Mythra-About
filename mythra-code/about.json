@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "mythra-code",
+  "appliesFrom": "2.0.0",
+  "tagline": "Hand work to AI coding agents, and see which of it is really done.",
+  "intro": "Mythra Code is a desktop app for getting work done with AI coding agents such as Claude Code and Codex, several at once if you like. Each agent works in its own copy of your project, and when it's finished Mythra runs your checks itself, so you can see what really works before anything lands. Version 2.0 is a new app, rebuilt from scratch.",
+  "highlights": [
+    {
+      "icon": "ClipboardCheck",
+      "title": "Proof, not promises",
+      "body": "When an agent finishes, Mythra runs your project's own checks and writes a Receipt: what passed, what changed and what looks risky, kept apart from what the agent says."
+    },
+    {
+      "icon": "FolderGit2",
+      "title": "Your files stay put",
+      "body": "Each thread works in its own copy of your project. Nothing reaches your branch until you press Land, and nothing goes to GitHub unless you choose it."
+    },
+    {
+      "icon": "ListChecks",
+      "title": "One place for what needs you",
+      "body": "The Inbox gathers every question, approval, failed check and finished piece of work from all your projects, with what has waited longest on top."
+    },
+    {
+      "icon": "Split",
+      "title": "Try it more than one way",
+      "body": "Start another attempt from the same files with a different model and compare them side by side, or ask an agent from another provider for a second opinion."
+    },
+    {
+      "icon": "Bot",
+      "title": "The agents you already use",
+      "body": "Works with Claude Code and Codex, plus OpenRouter and Cursor, with their own sign-ins or your API keys. Add more than one account if you have them."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "You decide what it may do",
+      "body": "Choose Read only, Ask first, Edit files or Full access for each thread. Ask first, where new threads start, asks before each edit and each command that could change something."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-thread.webp",
+      "alt": "A thread in Mythra Code's light theme: a request to remember the chosen theme, its Done when list with a passed test and a signed-off statement, and the agent's reply.",
+      "caption": "Say what you want and what “done” means. Mythra keeps track of what has been proven.",
+      "theme": "light"
+    },
+    {
+      "file": "02-receipt.webp",
+      "alt": "A Receipt comparing three attempts at one task: attempt A passed every check, attempt B failed one and has risks flagged, and attempt C is still working.",
+      "caption": "The Receipt shows what passed, what failed and what looks risky, with attempts side by side.",
+      "theme": "light"
+    },
+    {
+      "file": "03-inbox.webp",
+      "alt": "The Inbox: an agent asking to run a command, with Allow once and Deny buttons, questions from other threads, a task with two attempts, and a list of failed checks.",
+      "caption": "The Inbox shows what needs you across all your projects, and you can answer right there.",
+      "theme": "light"
+    },
+    {
+      "file": "04-welcome.webp",
+      "alt": "The welcome screen: the Mythra Code logo framed with paper flowers, the words “Welcome to Mythra Code” and a Get started button.",
+      "caption": "A short setup connects your agents, GitHub if you like, and your first project.",
+      "theme": "light"
+    },
+    {
+      "file": "05-dark-changes.webp",
+      "alt": "A Receipt in the dark theme: the agent's summary of its work, then the changed file with each added line.",
+      "caption": "Read every changed line and note what should change, here in the dark theme.",
+      "theme": "dark"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "Mythra Code uses the coding agents already on your computer, with the sign-ins and plans you have. Add a project folder, start a thread and say what you want, the way you'd explain it to a colleague.",
+      "bullets": [
+        "The agent works in its own copy of your project, so you can start another thread right away.",
+        "When it's done, Mythra runs your checks and the work shows up in your Inbox.",
+        "Open the Receipt to see what passed and what changed, and ask for changes on any line.",
+        "Happy with it? Keep it, then Land: merge it into your branch, or push it and open a pull request."
+      ]
+    },
+    {
+      "title": "New in 2.0",
+      "body": "Mythra Code 2.0 is a new app, built from the ground up. Besides Receipts, the Inbox and Land, it brings:",
+      "bullets": [
+        "Plans: send items from a checklist in your project to agents, and tick them once the work has landed.",
+        "Agents that work together. Say “have Codex review this when you're done” and it's arranged.",
+        "One GitHub sign-in to clone, publish, push, and open and merge pull requests.",
+        "Usage in one place: what's left on your plans, what your AI tools used, and a spending limit for API keys.",
+        "A Run button that starts your app from a thread, a built-in terminal, and voice input.",
+        "Agents run apart from the window: they keep working if it crashes, and when you close it, you choose whether they go on.",
+        "A few 1.x features are gone, such as LM Studio and checkpoints. The release notes say why."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Anyone who hands work to coding agents and keeps asking: which one needs me, is it really done, and can I trust it?",
+      "bullets": [
+        "Running several agents on separate tasks at once, across your projects.",
+        "Fixing a bug with proof: a check that fails before the fix and passes after it.",
+        "Trying two models on the same task before you pick one.",
+        "Working through a project plan one item at a time."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "There's no Mythra account and no tracking. Your threads and settings stay on your computer, and API keys are kept in your system's secure credential store. What you give an agent goes to the provider you chose, and your first message in a thread also goes to Claude Code or Codex to name the thread, which you can turn off. None of your work goes to GitHub unless you press a button for it."
+    }
+  ],
+  "requirements": [
+    "An Apple silicon Mac or a 64-bit Windows PC. Intel Macs and Linux aren't supported, and the app is in English only.",
+    "At least one coding agent with your own account: Claude Code (a Claude plan or an Anthropic API key) or Codex (a ChatGPT plan or an OpenAI API key). OpenRouter, through Codex, and Cursor work too.",
+    "Git, so each thread can have its own copy of your project.",
+    "Usage is billed by the provider and account you choose. Voice input needs an OpenAI or OpenRouter API key.",
+    "Coming from 1.x? 2.0 starts fresh. Your old threads, settings and keys stay on your computer, but 2.0 can't open them.",
+    "On Windows the installer isn't code-signed yet, so you may see an “Unknown publisher” warning."
+  ],
+  "links": [
+    {
+      "label": "Source code on GitHub",
+      "url": "https://github.com/m17h/Mythra-Code"
+    }
+  ]
+}

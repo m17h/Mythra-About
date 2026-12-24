@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "id": "agent-relay",
+  "tagline": "Your agent skills and instructions, the same on every computer you use.",
+  "intro": "Agent Relay keeps one library of skills for Claude Code and Codex, plus your CLAUDE.md and AGENTS.md instruction files, in sync across your Macs and Windows PCs. Change a skill on one computer and the others get it too. Your agents pick everything up on their own, with nothing to set up inside them.",
+  "highlights": [
+    {
+      "icon": "Library",
+      "title": "One skill library",
+      "body": "Create, edit, rename or delete a skill on any computer, and the change reaches all of them. Sort skills into folders and edit them in a proper editor with a live preview."
+    },
+    {
+      "icon": "Link2",
+      "title": "Works with your agents",
+      "body": "Skills are linked into the folders Claude Code and Codex already read. Turn each skill on for Claude Code, Codex or both, and for every computer or only some."
+    },
+    {
+      "icon": "ScrollText",
+      "title": "Instructions everywhere",
+      "body": "See and edit the CLAUDE.md and AGENTS.md of each of your computers from any of them. An edit for a computer that's switched off is applied the next time it's online."
+    },
+    {
+      "icon": "History",
+      "title": "Nothing gets lost",
+      "body": "Every change is saved in a history that shows which computer made it. Compare before and after, and undo any change with one click."
+    },
+    {
+      "icon": "RefreshCw",
+      "title": "Sync your way",
+      "body": "Sync through a private GitHub repository or any git server, directly between computers on the same network, or through Tailscale when they're far apart."
+    },
+    {
+      "icon": "CircleArrowUp",
+      "title": "Keep agents up to date",
+      "body": "See which version of Claude Code and Codex each computer has, and update them all at once with Update agents everywhere."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-skills.webp",
+      "alt": "Agent Relay's Skills screen: a library of skills sorted into folders, with the code-review skill open in the editor.",
+      "caption": "Your skill library, sorted into folders, with an editor for each skill.",
+      "theme": "light"
+    },
+    {
+      "file": "02-machines.webp",
+      "alt": "The Machines screen with three computers, their Claude Code and Codex versions, and pairing options below.",
+      "caption": "Every computer at a glance, with its agents and instruction files.",
+      "theme": "light"
+    },
+    {
+      "file": "03-instructions.webp",
+      "alt": "The Instructions screen editing the CLAUDE.md of another computer, with a note that it will apply when that computer is next online.",
+      "caption": "Edit another computer's CLAUDE.md. It applies when that computer is back online.",
+      "theme": "light"
+    },
+    {
+      "file": "04-history.webp",
+      "alt": "The Activity screen in dark mode: a timeline of changes and a before-and-after view of one change, with a Revert button.",
+      "caption": "A history of every change, with a before-and-after view and one-click undo.",
+      "theme": "dark"
+    },
+    {
+      "file": "05-sync.webp",
+      "alt": "Sync settings: a git remote with a Connect GitHub option, and direct sync between computers.",
+      "caption": "Sync through GitHub or a git server, directly between computers, or both.",
+      "theme": "light"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "Install Agent Relay on each computer you use with Claude Code or Codex. Setup finds your agents, brings in the skills you already have, and asks how your computers should stay in touch.",
+      "bullets": [
+        "Skills you already have are moved into the library and linked back where they were, so nothing stops working. Folders Agent Relay didn't create are never overwritten.",
+        "To sync through GitHub, Agent Relay finds your library on your account or creates a private repository for it. Any other git server works too.",
+        "To sync directly, turn on direct sync on both computers and pair them once with a 6-digit code. Computers on the same network find each other; others can be added by address, for example through Tailscale.",
+        "If two computers change the same file at the same time, your version is kept and the other one is saved next to it for you to review."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "People who use coding agents on more than one computer and want the same skills and habits everywhere.",
+      "bullets": [
+        "Writing a skill once, like code-review or release-notes, and having it on every computer.",
+        "Keeping your CLAUDE.md and AGENTS.md in step without copying files around.",
+        "Seeing what changed, when, and on which computer, and undoing a mistake."
+      ]
+    },
+    {
+      "title": "Your data",
+      "body": "Your library is a normal folder on your computer (Agent Relay in your home folder by default), so you can browse it in Finder or Explorer. Agent Relay has no account and no servers of its own: your skills only travel to your own computers and to a git repository you choose. When computers sync directly, they must be paired first, and what they send each other is encrypted."
+    }
+  ],
+  "requirements": [
+    "For Claude Code and Codex. Install at least one of them on each computer.",
+    "Needs Git on each computer. On a Mac, Apple's command line tools include it; on Windows, install Git for Windows. Setup tells you if it's missing.",
+    "Syncing needs a private GitHub repository or another git server, or your computers on the same network (or Tailscale). Connecting GitHub uses the GitHub CLI's sign-in.",
+    "macOS (Apple silicon and Intel) and Windows (64-bit)."
+  ],
+  "links": []
+}
