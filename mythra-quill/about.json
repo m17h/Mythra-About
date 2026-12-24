@@ -1,97 +1,118 @@
 {
   "schema": 1,
   "id": "mythra-quill",
+  "appliesFrom": "0.3.0",
   "tagline": "A familiar word processor with Claude built in to help you write.",
-  "intro": "Mythra Quill is a desktop word processor that works the way Word does: a ribbon, real page layout, styles, tables and your own .docx files. Open the Claude panel and ask, in plain words, for a new section, a proofread or a tidier layout, and watch the changes appear in your document. Anything Claude does can be undone like any other edit.",
+  "intro": "Mythra Quill is a desktop word processor that works the way Word does: a ribbon, real page layout, styles, tables and your own .docx files. It checks grammar, manages citations, merges letters and compares documents. Select a sentence or open the Claude panel and ask, in plain words, for a rewrite, a new section or a review. Anything Claude does can be undone like any other edit.",
   "highlights": [
     {
       "icon": "FileText",
       "title": "Feels like Word",
-      "body": "Headings and styles, lists, tables, charts, headers and footers, footnotes and a table of contents, laid out on real pages."
+      "body": "Styles, themes, cover pages, tables, charts, diagrams, footnotes, citations, an index and a table of contents, laid out on real pages."
     },
     {
       "icon": "Sparkles",
-      "title": "Claude built in",
-      "body": "Ask Claude to draft, edit, proofread or format your document. It reads what you've written and makes the changes for you."
+      "title": "Claude where you write",
+      "body": "Select text to improve, shorten, translate or rewrite it, and see the changes before you accept them. Or ask Claude in its panel to draft, format or review the whole document."
     },
     {
-      "icon": "Undo2",
-      "title": "Every change is undoable",
-      "body": "Each change Claude makes is one step in your undo history, and before it replaces or removes a lot of text, it asks you first."
+      "icon": "PenLine",
+      "title": "Grammar and corrections",
+      "body": "Spelling and grammar suggestions, automatic corrections, a thesaurus and Read Aloud. All of it works offline."
     },
     {
       "icon": "MessagesSquare",
-      "title": "Comments and track changes",
-      "body": "Leave comments, reply to them and track edits, then accept or reject each change, just like reviewing in Word."
+      "title": "Made for reviewing",
+      "body": "Comments, tracked changes, comparing two versions, combining two people's edits, and limits on what others may change."
     },
     {
       "icon": "Files",
       "title": "Works with your files",
-      "body": "Opens and saves Word documents (.docx), Markdown, HTML and plain text, and prints or exports to PDF."
+      "body": "Opens and saves Word (.docx), Rich Text and OpenDocument files, and exports PDF, EPUB, Markdown and web pages. Files can have a password."
     },
     {
-      "icon": "PenLine",
-      "title": "Spell check and AutoRecover",
-      "body": "Misspelled words are underlined as you type, and Quill keeps a recovery copy of unsaved work in case something goes wrong."
+      "icon": "Undo2",
+      "title": "Nothing gets lost",
+      "body": "AutoSave, a history of earlier versions, and a recovery copy of unsaved work. Every change Claude makes is one step in your undo history."
     }
   ],
   "screenshots": [
     {
-      "file": "01-newsletter.webp",
-      "alt": "A community garden newsletter open in Mythra Quill, with a title, subtitle, headings and formatted paragraphs on a page below the Home ribbon.",
-      "caption": "A newsletter laid out with styles on a real page.",
+      "file": "06-cover.webp",
+      "alt": "The Design ribbon with themes, style sets, watermark and page borders above the green cover page of a report called A Greener City.",
+      "caption": "Themes and cover pages give a report a finished look.",
       "theme": "light"
     },
     {
-      "file": "02-claude-assistant.webp",
-      "alt": "The Claude panel beside the newsletter. Claude has added a How to get involved section with three bullet points after being asked in plain words, and lists the steps it took.",
-      "caption": "Ask Claude for a new section, and it writes it into your document in your own styles.",
+      "file": "07-claude-rewrite.webp",
+      "alt": "A selected paragraph with the Improve writing card above it. The card shows Claude’s wording with removed words struck through and new words underlined, and buttons to replace, insert below, copy or try again.",
+      "caption": "Select text, and see what Claude would change before you accept it.",
       "theme": "light"
     },
     {
-      "file": "03-tables.webp",
-      "alt": "A table of winter workday dates, tasks and meeting places, with the Table Design ribbon open showing table style options.",
-      "caption": "Tables with built-in styles, header rows and banding.",
+      "file": "08-references.webp",
+      "alt": "The References ribbon above a report page with cited text and a captioned column chart of trees planted each year.",
+      "caption": "Citations, captions and charts for papers and reports.",
       "theme": "light"
     },
     {
-      "file": "04-review.webp",
-      "alt": "The Review ribbon with Track Changes on. Edits in the first paragraph are marked as insertions and deletions, a chart shows produce donated by month, and a comment from a co-editor sits in the margin.",
-      "caption": "Track changes and threaded comments for reviewing with others.",
+      "file": "09-review.webp",
+      "alt": "The Review ribbon with Track Changes on. Replaced words are marked in the text, and a comment from Sam sits in the margin beside the paragraph it is about.",
+      "caption": "Tracked changes and comments for reviewing with others.",
       "theme": "light"
     },
     {
-      "file": "05-dark-mode.webp",
-      "alt": "Mythra Quill in dark mode with the Claude panel open, showing suggestions such as Proofread and tighten this document.",
-      "caption": "Dark mode, with the Claude panel ready for your first request.",
+      "file": "10-dark-mode.webp",
+      "alt": "Mythra Quill in dark mode with the Claude panel open. Claude has added a Thank you section before the references and lists the steps it took.",
+      "caption": "Ask Claude for a new section, here in dark mode.",
       "theme": "dark"
     }
   ],
   "sections": [
     {
       "title": "How Claude helps",
-      "body": "Click Claude in the top corner to open the assistant beside your document. Describe what you want and Claude reads your document, then makes the changes using Quill's own editing tools. You can see each step it took and jump to the text it changed.",
+      "body": "Select some text and choose what you want, or click Claude in the top corner to open the assistant beside your document. Claude reads your document, then makes the changes using Quill's own editing tools. You can see each step it took and jump to the text it changed.",
       "bullets": [
-        "Draft new sections, letters and reports.",
-        "Proofread, tighten or change the tone of what you've written.",
-        "Format a rough draft into a polished document with proper headings, lists and tables.",
-        "Turn on Track Changes and Claude's edits are marked as tracked changes under its own name, for you to accept or reject.",
+        "Draft new sections, letters and reports, or continue from the cursor.",
+        "Improve, shorten, translate or change the tone of a passage.",
+        "Turn on Suggest only and every edit is a tracked change for you to accept or reject.",
+        "Ask Claude in a comment, and it answers there or suggests an edit.",
+        "Attach documents, PDFs and pictures for Claude to work from.",
         "By default Claude can only work inside your document. Web search and access to other files are off unless you turn them on in its settings."
+      ]
+    },
+    {
+      "title": "For longer documents",
+      "body": "Reports, papers and manuals keep themselves in order.",
+      "bullets": [
+        "Citations and a bibliography in APA, MLA, Chicago, IEEE or Harvard style, with BibTeX and RIS import.",
+        "Table of contents, table of figures, index and cross-references that update with your text.",
+        "Outline view, a Navigation pane and Find and Replace with formatting and wildcards.",
+        "Themes that restyle a whole document in one click."
+      ]
+    },
+    {
+      "title": "For letters and forms",
+      "body": "Write once and send to many, or collect answers.",
+      "bullets": [
+        "Mail merge: letters, labels and envelopes from an Excel or CSV list.",
+        "Forms with text boxes, check boxes, lists and dates.",
+        "Restrict Editing, so others can only comment, suggest changes or fill in the form."
       ]
     },
     {
       "title": "Good for",
       "body": "Everyday writing at home, at school or in a small business.",
       "bullets": [
-        "Letters, reports, memos, resumes and newsletters (there are templates to start from).",
+        "Letters, reports, memos, resumes and newsletters (there are templates to start from, and you can save your own).",
         "Opening Word documents people send you, and sending them back.",
-        "Reviewing a document with someone else using comments and tracked changes.",
-        "Getting a first draft down quickly, with Claude there to help."
+        "Papers with sources, figures and an index.",
+        "An accessibility checker helps make documents everyone can read."
       ]
     },
     {
       "title": "Your data",
-      "body": "Your documents are ordinary files saved wherever you choose. When you ask Claude something, the parts of the document it needs are sent to Claude to get an answer. Quill never stores or passes on your Claude sign-in, and an API key you add is encrypted by your computer's secure storage."
+      "body": "Your documents are ordinary files saved wherever you choose. Spelling, grammar, comparing and the accessibility checker run on your computer. When you ask Claude something, the parts of the document it needs are sent to Claude to get an answer. Quill never stores or passes on your Claude sign-in, and an API key you add is encrypted by your computer's secure storage."
     }
   ],
   "requirements": [
