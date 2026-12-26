@@ -18,7 +18,7 @@
     {
       "icon": "ListChecks",
       "title": "One place for what needs you",
-      "body": "The Inbox gathers every question, approval, failed check and finished piece of work from all your projects, with what has waited longest on top."
+      "body": "The Inbox lists every thread that has a question, needs your approval or finished while you weren't looking, from all your projects. It leaves once you've seen it. Notifications tell you too, on Windows and on a Mac."
     },
     {
       "icon": "Split",
@@ -50,9 +50,9 @@
       "theme": "light"
     },
     {
-      "file": "03-inbox.webp",
-      "alt": "The Inbox: an agent asking to run a command, with Allow once and Deny buttons, questions from other threads, a task with two attempts, and a list of failed checks.",
-      "caption": "The Inbox shows what needs you across all your projects, and you can answer right there.",
+      "file": "03-inbox-2.webp",
+      "alt": "The Inbox: an agent asking to run a command, with Allow once and Deny buttons, then more threads with a question or an approval under Needs you, finished threads under Finished, and a folded Working section.",
+      "caption": "The Inbox lists what needs you and what finished while you were away, and you can answer right there.",
       "theme": "light"
     },
     {
@@ -66,6 +66,12 @@
       "alt": "A Receipt in the dark theme: the agent's summary of its work, then the changed file with each added line.",
       "caption": "Read every changed line and note what should change, here in the dark theme.",
       "theme": "dark"
+    },
+    {
+      "file": "06-agents.webp",
+      "alt": "A thread whose agent split its work across six helpers. In the chat, one line says “3 agents working · 3 waiting”; the Agents list on the right shows three at work and three waiting for a slot in this thread.",
+      "caption": "One small line shows the agents at work. The Agents list has the detail, and helpers over your limit wait their turn.",
+      "theme": "light"
     }
   ],
   "sections": [
@@ -84,11 +90,14 @@
       "body": "Mythra Code 2.0 is a new app, built from the ground up. Besides Receipts, the Inbox and Land, it brings:",
       "bullets": [
         "Plans: send items from a checklist in your project to agents, and tick them once the work has landed.",
-        "Agents that work together. Say “have Codex review this when you're done” and it's arranged.",
+        "Agents that work together. Say “have Codex review this when you're done” and it's arranged. When you ask, agents start agents in other threads and read your other threads.",
+        "One small line in the chat, such as “7 agents working · 1 waiting”, shows who's at work and opens the Agents list. Limit how many helpers work at once, per thread and per computer.",
+        "Use the sidebar as your inbox if you like: what waits for you moves to the top, and working threads fold away.",
         "One GitHub sign-in to clone, publish, push, and open and merge pull requests.",
         "Usage in one place: what's left on your plans, what your AI tools used, and a spending limit for API keys.",
         "A Run button that starts your app from a thread, a built-in terminal, and voice input.",
         "Agents run apart from the window: they keep working if it crashes, and when you close it, you choose whether they go on.",
+        "A welcome that waits for your click over still water, and Reduced motion in Settings if you prefer less movement.",
         "A few 1.x features are gone, such as LM Studio and checkpoints. The release notes say why."
       ]
     },
@@ -104,15 +113,15 @@
     },
     {
       "title": "Your data",
-      "body": "There's no Mythra account and no tracking. Your threads and settings stay on your computer, and API keys are kept in your system's secure credential store. What you give an agent goes to the provider you chose, and your first message in a thread also goes to Claude Code or Codex to name the thread, which you can turn off. None of your work goes to GitHub unless you press a button for it."
+      "body": "There's no Mythra account. Your threads and settings stay on your computer, and API keys are kept in your system's secure credential store. What you give an agent goes to the provider you chose, and your first message in a thread also goes to Claude Code or Codex to name the thread, which you can turn off. None of your work goes to GitHub unless you press a button for it.\n\nOnce a day, Mythra sends us anonymous usage counts, so we know how many people use it, how often and with which models. We receive a random ID made on your computer, the date, the app version and whether it's the beta, Windows or macOS and its version, the type of processor, and how many turns ran on each provider and model. We never receive your chats, prompts or replies, your code or files, project or file names, account names or e-mail addresses, or keys, and we never store your IP address. Turn it off in Settings › Privacy, or set DO_NOT_TRACK=1."
     }
   ],
   "requirements": [
-    "An Apple silicon Mac or a 64-bit Windows PC. Intel Macs and Linux aren't supported, and the app is in English only.",
+    "An Apple silicon Mac with macOS 14.5 or later, or a 64-bit Windows PC. Intel Macs and Linux aren't supported, and the app is in English only.",
     "At least one coding agent with your own account: Claude Code (a Claude plan or an Anthropic API key) or Codex (a ChatGPT plan or an OpenAI API key). OpenRouter, through Codex, and Cursor work too.",
     "Git, so each thread can have its own copy of your project.",
     "Usage is billed by the provider and account you choose. Voice input needs an OpenAI or OpenRouter API key.",
-    "Coming from 1.x? 2.0 starts fresh. Your old threads, settings and keys stay on your computer, but 2.0 can't open them.",
+    "Coming from 1.x? 2.0 starts fresh. Your old threads, settings and keys stay on your computer, but 2.0 can't open them. On a Mac older than macOS 14.5, update macOS first: 1.x still offers 2.0 there, but it won't open until you do.",
     "On Windows the installer isn't code-signed yet, so you may see an “Unknown publisher” warning."
   ],
   "links": [
