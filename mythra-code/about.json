@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "mythra-code",
-  "appliesFrom": "2.0.0",
+  "appliesFrom": "2.0.1",
   "tagline": "Hand work to AI coding agents, and see which of it is really done.",
   "intro": "Mythra Code is a desktop app for getting work done with AI coding agents such as Claude Code and Codex, several at once if you like. Each agent works in its own copy of your project, and when it's finished Mythra runs your checks itself, so you can see what really works before anything lands. Version 2.0 is a new app, rebuilt from scratch.",
   "highlights": [
@@ -93,7 +93,7 @@
         "Agents that work together. Say “have Codex review this when you're done” and it's arranged. When you ask, agents start agents in other threads and read your other threads.",
         "One small line in the chat, such as “7 agents working · 1 waiting”, shows who's at work and opens the Agents list. Limit how many helpers work at once, per thread and per computer.",
         "Use the sidebar as your inbox if you like: what waits for you moves to the top, and working threads fold away.",
-        "One GitHub sign-in to clone, publish, push, and open and merge pull requests.",
+        "One GitHub sign-in to clone, publish, push, and open and merge pull requests. Since 2.0.1 you also sign in to Claude Code, Codex and Cursor from the app.",
         "Usage in one place: what's left on your plans, what your AI tools used, and a spending limit for API keys.",
         "A Run button that starts your app from a thread, a built-in terminal, and voice input.",
         "Agents run apart from the window: they keep working if it crashes, and when you close it, you choose whether they go on.",
@@ -113,7 +113,7 @@
     },
     {
       "title": "Your data",
-      "body": "There's no Mythra account. Your threads and settings stay on your computer, and API keys are kept in your system's secure credential store. What you give an agent goes to the provider you chose, and your first message in a thread also goes to Claude Code or Codex to name the thread, which you can turn off. None of your work goes to GitHub unless you press a button for it.\n\nOnce a day, Mythra sends us anonymous usage counts, so we know how many people use it, how often and with which models. We receive a random ID made on your computer, the date, the app version and whether it's the beta, Windows or macOS and its version, the type of processor, and how many turns ran on each provider and model. We never receive your chats, prompts or replies, your code or files, project or file names, account names or e-mail addresses, or keys, and we never store your IP address. Turn it off in Settings › Privacy, or set DO_NOT_TRACK=1."
+      "body": "There's no Mythra account. Your threads and settings stay on your computer, and API keys are kept in your system's secure credential store. What you give an agent goes to the provider you chose, and your first message in a thread also goes to Claude Code or Codex to name the thread, which you can turn off. None of your work goes to GitHub unless you press a button for it.\n\nOnce a day, Mythra sends us anonymous usage counts, so we know how many people use it, how often and with which models. We receive a random ID made on your computer, the date, the app version and whether it's the beta, Windows or macOS and its version, the type of processor, and how many turns ran on each provider and model. We never receive your chats, prompts or replies, your code or files, project or file names, account names or e-mail addresses, or keys, and we never store your IP address. The counts are always on, and Settings › Privacy shows exactly what they hold."
     }
   ],
   "requirements": [
