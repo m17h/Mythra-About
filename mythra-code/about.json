@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "mythra-code",
-  "appliesFrom": "2.0.1",
+  "appliesFrom": "2.1.0",
   "tagline": "Hand work to AI coding agents, and see which of it is really done.",
   "intro": "Mythra Code is a desktop app for getting work done with AI coding agents such as Claude Code and Codex, several at once if you like. Each agent works in its own copy of your project, and when it's finished Mythra runs your checks itself, so you can see what really works before anything lands. Version 2.0 is a new app, rebuilt from scratch.",
   "highlights": [
@@ -94,7 +94,7 @@
         "One small line in the chat, such as “7 agents working · 1 waiting”, shows who's at work and opens the Agents list. Limit how many helpers work at once, per thread and per computer.",
         "Use the sidebar as your inbox if you like: what waits for you moves to the top, and working threads fold away.",
         "One GitHub sign-in to clone, publish, push, and open and merge pull requests. Since 2.0.1 you also sign in to Claude Code, Codex and Cursor from the app.",
-        "Usage in one place: what's left on your plans, what your AI tools used, and a spending limit for API keys.",
+        "Usage in one place: what's left on your plans and of your OpenRouter credits, what your AI tools used, and a spending limit for API keys. Since 2.1.0 the sidebar can follow the model you're using, and Cursor's monthly usage shows too, on Windows.",
         "A Run button that starts your app from a thread, a built-in terminal, and voice input.",
         "Agents run apart from the window: they keep working if it crashes, and when you close it, you choose whether they go on.",
         "A welcome that waits for your click over still water, and Reduced motion in Settings if you prefer less movement.",
