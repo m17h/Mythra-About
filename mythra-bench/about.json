@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "mythra-bench",
+  "appliesFrom": "0.2.0",
+  "tagline": "Plan what you're building in 3D, from photos and scans, with AI agents.",
+  "intro": "Mythra Bench is a workbench for things you make: electronics in a case, a bracket, a repair. Measure parts from photos, arrange them in 3D, see whether they fit, and keep track of the screws.\n\nAI agents can help. Ask whether a cable still fits, or have them build a 3D part from your photos and scans. You decide which changes to keep.",
+  "highlights": [
+    {
+      "icon": "Layers",
+      "title": "See if it fits",
+      "body": "Set the space inside your case, add your parts and drag them into place. Bench warns you when two parts are too close to each other or to a wall."
+    },
+    {
+      "icon": "Image",
+      "title": "Measure from a photo",
+      "body": "Take a picture next to a ruler, mark a known length, and read the other sizes in millimeters. Trace an outline to turn it into a flat 3D part."
+    },
+    {
+      "icon": "Bot",
+      "title": "Ask an agent",
+      "body": "Agents see your parts, sizes and list. They answer questions and suggest changes, which you preview in 3D and apply or discard."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Rebuild a part in 3D",
+      "body": "Choose up to eight photos and three scans of the same object. One agent builds a 3D model from them, and a second one can check it."
+    },
+    {
+      "icon": "Smartphone",
+      "title": "Send from your phone",
+      "body": "Scan a code with your iPhone to send photos and LiDAR scans to your PC over your own Wi-Fi."
+    },
+    {
+      "icon": "ListChecks",
+      "title": "Every screw counted",
+      "body": "Keep a list of parts and fasteners with what you need, what you have and what's still missing."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-fit.webp",
+      "alt": "A 3D view of a bike light: a circuit board, a battery holder, a USB-C board and a power button on a base plate, inside an outlined box. A card says 1 clearance warning: 0.90 mm gap between the battery holder and the board.",
+      "caption": "Arrange your parts in 3D and see right away what's too close.",
+      "theme": "dark"
+    },
+    {
+      "file": "02-agents.webp",
+      "alt": "The Agents panel next to the 3D view. The agent explains that the battery holder is too close to the board and proposes moving it 5 mm, with Preview 3D, Apply and Discard buttons.",
+      "caption": "Ask an agent, then preview its idea before you apply it.",
+      "theme": "dark"
+    },
+    {
+      "file": "03-photos.webp",
+      "alt": "A photo of a metal plate above a ruler. The scale is set to 100 mm on the ruler, and lines on the plate show a width of 90 mm, a height of 42 mm and 68 mm from hole to hole.",
+      "caption": "Set the scale from a ruler and measure anything in the photo.",
+      "theme": "dark"
+    },
+    {
+      "file": "04-parts-list.webp",
+      "alt": "The Parts list window: base plate screws 4 of 4, board standoffs 2 of 4 with 2 missing, a micro:bit and AAA batteries. The selected screw's details are on the right.",
+      "caption": "Know which screws and parts you have, and which are missing.",
+      "theme": "dark"
+    },
+    {
+      "file": "05-exploded.webp",
+      "alt": "The same bike light in the exploded view, with its parts stacked apart above the base plate. The View card has buttons to assemble, explode or sort the parts.",
+      "caption": "Take it apart on screen to look at every piece.",
+      "theme": "dark"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "Each project is a normal folder in your Documents.",
+      "bullets": [
+        "Make a project and add parts: from a photo, a scan, or by typing in a size.",
+        "Set the space they have to fit in, and drag them into place.",
+        "Press 4 to check the fit, or 5 to ask an agent.",
+        "Changes save by themselves, and you can undo them."
+      ]
+    },
+    {
+      "title": "Good to know",
+      "body": "The fit check compares the outer box of each part. It doesn't know about curves, cables, plugs or how you put things together, so measure anything that has to fit exactly yourself."
+    },
+    {
+      "title": "Your data",
+      "body": "Projects, photos and scans stay in your project folder. When you ask an agent, your recent messages, the scene and the parts list go to the AI service you chose, plus the photos and scans you picked. The phone connection stays on your own Wi-Fi. Mythra Bench also goes online to check for its own updates."
+    }
+  ],
+  "requirements": [
+    "Windows 10 or 11 (64-bit). There is no Mac version yet.",
+    "The agents need Claude Code or Codex, installed and signed in, or an OpenRouter API key. Measuring, arranging and the parts list work without them.",
+    "Sending from a phone needs an iPhone on the same Wi-Fi. LiDAR scans need an iPhone with LiDAR and a scanner app.",
+    "The installer isn't signed yet, so Windows may show a warning."
+  ],
+  "links": []
+}

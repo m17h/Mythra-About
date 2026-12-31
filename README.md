@@ -13,6 +13,8 @@ Mythra Work or of the app.
 | `mythra-chat` | Mythra Chat |
 | `mythra-harness` | Mythra Harness |
 | `agent-relay` | Agent Relay |
+| `mythra-type` | Mythra Type (called FlowType before 2.2.0) |
+| `mythra-bench` | Mythra Bench |
 
 ## Change a page
 

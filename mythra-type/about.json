@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "id": "mythra-type",
+  "appliesFrom": "2.2.0",
+  "tagline": "Talk instead of typing, in any app on your Mac.",
+  "intro": "Mythra Type writes what you say, right where your cursor is: in an email, a document or a chat. Press a shortcut, talk, and press it again. It works offline from the start, and your voice stays on your Mac unless you choose an online service.\n\nIt also makes typing easier, with one-hand typing, word suggestions and help for shaky hands. It was called FlowType before version 2.2.",
+  "highlights": [
+    {
+      "icon": "Mic",
+      "title": "Dictate anywhere",
+      "body": "Press ⌥Z in any app and talk. Mythra Type adds the punctuation, and in most apps the words appear while you're still speaking."
+    },
+    {
+      "icon": "PenLine",
+      "title": "Let it write for you",
+      "body": "Press ⌥X and say what you need, such as “Reply to Sam that Thursday works”. A finished message appears where you're typing."
+    },
+    {
+      "icon": "Lock",
+      "title": "Private from the start",
+      "body": "Speech is turned into text on your Mac, without the internet. Online services are there if you want them, and nothing goes to one until you choose it."
+    },
+    {
+      "icon": "PersonStanding",
+      "title": "Easier typing",
+      "body": "Type whole words with one hand, ignore keys pressed twice by accident, fix slips as they happen, or pick from suggested words. Each has its own switch."
+    },
+    {
+      "icon": "Undo2",
+      "title": "Fix it by voice",
+      "body": "Say “change Tuesday to Thursday” and the text changes. Escape throws a recording away, and a shortcut takes back what was just typed."
+    },
+    {
+      "icon": "Keyboard",
+      "title": "Start it your way",
+      "body": "Press a shortcut, hold a single key, or use a foot pedal, a mouse button, a game controller or Siri."
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-talk.webp",
+      "alt": "A letter in a plain window. Above it, Mythra Type's black bar says Listening, On this Mac, and shows the words being spoken. The same words are already in the letter.",
+      "caption": "Talk, and your words appear where your cursor is.",
+      "theme": "light"
+    },
+    {
+      "file": "02-home.webp",
+      "alt": "Mythra Type's Home page with its green logo, the shortcuts for Dictate and Compose with a Start button each, and the last three dictations with a Copy button.",
+      "caption": "Both ways to start talking, and the last things you said.",
+      "theme": "light"
+    },
+    {
+      "file": "03-accessibility.webp",
+      "alt": "The Accessibility page in the dark theme, with switches for one-hand typing, steady keys, fix slips, word suggestions and read aloud. One-hand typing is on for the left hand.",
+      "caption": "Help with typing, each with its own switch. Here in the dark theme.",
+      "theme": "dark"
+    },
+    {
+      "file": "06-suggestions.webp",
+      "alt": "A shopping list ending in the letters “br”. A small strip under the cursor offers bread, broccoli and brown, each with a shortcut.",
+      "caption": "Word suggestions show up next to your cursor. Press the keys or click one.",
+      "theme": "light"
+    },
+    {
+      "file": "04-app-styles.webp",
+      "alt": "The App styles page: Mail is set to Formal, Messages to Casual and Terminal to Exact, with an example of each style below.",
+      "caption": "Formal in your email, casual in your chats: choose a style for each app.",
+      "theme": "light"
+    },
+    {
+      "file": "05-shortcuts.webp",
+      "alt": "The Shortcuts page, with the keys for Dictate and Compose, a single key to hold, a button or pedal, and Siri and other apps.",
+      "caption": "Change the shortcuts, or start with a key, a pedal or Siri.",
+      "theme": "light"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How it works",
+      "body": "The first time you open Mythra Type, a short tour sets it up with you.",
+      "bullets": [
+        "Allow the microphone, and allow it to type into your other apps.",
+        "Click where you want to write, then press ⌥Z and talk.",
+        "Press ⌥Z again when you're done.",
+        "Add names and words to the dictionary, so they're always spelled your way."
+      ]
+    },
+    {
+      "title": "Good for",
+      "body": "Anyone who would rather talk than type, or for whom typing is hard:",
+      "bullets": [
+        "Emails, messages and first drafts.",
+        "Resting sore hands or wrists.",
+        "Typing with one hand, left or right.",
+        "Shaky hands that press a key twice."
+      ]
+    },
+    {
+      "title": "Price",
+      "body": "Mythra Type is free for 14 days, counted from your first dictation. After that a license costs $14.99, plus tax where it applies. You pay once, and it works on 3 of your computers. If you bought FlowType, your license keeps working."
+    },
+    {
+      "title": "Your data",
+      "body": "Dictation runs on your Mac by default, and your history stays there. If you choose OpenAI or OpenRouter, your recording goes to that service. With Compose, what you say goes there as text when you choose an online writer, and your screen only if you allow it. What you type with the typing help is never saved or sent. Keys and your license are kept in the Keychain. With a license, Mythra Type checks it once a day on its website."
+    }
+  ],
+  "requirements": [
+    "A Mac with Apple silicon and macOS 12 or later. A Windows version is planned.",
+    "On macOS 26 or later it uses Apple's own speech engine. On older versions it downloads the Whisper speech model once, about 141 MB.",
+    "Voice changes, one-hand typing and word suggestions know English only.",
+    "Online services need your own account, such as OpenRouter, an OpenAI API key or a ChatGPT plan for Codex."
+  ],
+  "links": []
+}
